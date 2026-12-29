@@ -22,17 +22,17 @@ Read full article:
 - [published version on JBES](https://www.tandfonline.com/doi/abs/10.1080/07350015.2021.1895815)
 
 
-#### <font color ="#263755" face = "Arial" > "Dyadic Double/Debiased Machine Learning for Analysing Determinants of Free Trade Agreements" </font>
+#### <font color ="#263755" face = "Arial" > "Double/Debiased Machine Learning for Dyadic Data" </font>
 
 with [Harold D.Chiang](https://sites.google.com/view/haroldchiang/home), [Joel Rodrigue](https://joelrodrigue.com/), and [Yuya Sasaki](https://sites.google.com/site/yuyasasaki/)
 
-_**Econometric Theory**_, forthcoming.
+_**Econometric Theory**_, 42 (6), pp. 1616-1637 (2026).
 
 **Code & Data**: [Replication package](https://drive.google.com/file/d/14Ph9ne_-4070ambP0mw4IEwRyQmyieCg/view?usp=sharing)
 
 Read full article:
 
-- [published version](https://www.cambridge.org/core/journals/econometric-theory/article/doubledebiased-machine-learning-for-dyadic-data/463CA7664A3252892656F934591B54E3)
+- [published version](https://doi.org/10.1017/S0266466625100273)
 
 
 #### <font color ="#263755" face = "Arial" > "Identification-robust Inference for the LATE with High-dimensional Covariates" </font>
